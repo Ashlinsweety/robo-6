@@ -44,5 +44,6 @@ To understand linear and circular interpolation of industrial manipulator and de
 # OUTPUT:
 
 <img width="960" height="1280" alt="WhatsApp Image 2026-09-02 at 10 56 04 AM" src="https://github.com/user-attachments/assets/d5b7921e-fe48-4291-b7c1-15ae8af7644d" />
+
 # RESULT:
 Thus the experiment is successsfully executed.
